@@ -1,0 +1,397 @@
+.navbar {
+    font-size: 0.75rem; /* Letra pequeña y elegante */
+    letter-spacing: 1px;
+}
+
+.navbar .nav-link {
+    color: var(--color-text-light);
+    font-weight: 500;
+    position: relative; /* Necesario para la línea inferior animada */
+    padding-bottom: 5px; /* Espacio para que la línea no toque el texto */
+}
+
+.navbar .nav-link:hover, 
+.navbar .nav-link:focus {
+    color: var(--color-text-dark);
+}
+
+/* ==================== LÍNEA INFERIOR ANIMADA ==================== */
+/* Creamos la línea con ::before para no borrar la flecha de Bootstrap */
+.navbar .nav-link::before {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 1.5px;
+    bottom: 0;
+    left: 0;
+    background-color: var(--color-text-dark);
+    transition: width 0.3s ease;
+}
+
+/* Animación de la línea al hacer hover en la sección */
+.navbar .nav-item:hover > .nav-link::before {
+    width: 100%;
+}
+
+
+
+/* ==================== FLECHAS (CARET) ==================== */
+.navbar .dropdown-toggle::after {
+    vertical-align: middle;
+    margin-left: 5px;
+    border-top: 0.3em solid;
+    border-right: 0.3em solid transparent;
+    border-left: 0.3em solid transparent;
+    transition: transform 0.3s ease;
+}
+
+/* Girar la flechita 180 grados al pasar el mouse */
+.navbar .nav-item:hover > .dropdown-toggle::after {
+    transform: rotate(180deg);
+}
+
+/* ==================== SUBMENÚS (DROPDOWNS) ==================== */
+
+/* 1. Comportamiento Hover para abrir el menú sin clic (en pantallas grandes) */
+@media (min-width: 992px) {
+    .navbar .nav-item.dropdown:hover > .dropdown-menu {
+        display: block;
+        margin-top: 0; /* Evita que el mouse se pierda al bajar */
+        opacity: 1;
+        visibility: visible;
+        animation: fadeIn 0.3s ease;
+    }
+}
+
+/* 2. Diseño de la caja blanca del submenú */
+.custom-dropdown {
+    min-width: 100% !important; /* Mide lo mismo que la palabra madre */
+    width: auto;
+    white-space: nowrap; /* Evita que el texto se rompa en dos líneas */
+    border-radius: 0; /* Bordes rectos minimalistas */
+    padding: 10px 0; /* Aire arriba y abajo */
+    box-shadow: 0px 8px 15px rgba(0,0,0,0.05) !important; /* Sombra suave */
+    left: 50%; /* Centramos respecto al padre */
+    transform: translateX(-50%); /* Ajuste matemático perfecto al centro */
+    text-align: center;
+    border: none;
+    background-color: #ffffff;
+}
+
+/* 3. Textos de las opciones dentro del submenú */
+.custom-dropdown .dropdown-item {
+    font-size: 0.7rem; 
+    font-weight: 500;
+    letter-spacing: 1px;
+    color: var(--color-text-dark);
+    padding: 8px 15px;
+    display: inline-block;
+    width: 100%;
+    background-color: transparent;
+    transition: color 0.3s ease;
+}
+
+/* 4. Efecto al pasar el ratón sobre las opciones del submenú */
+.custom-dropdown .dropdown-item:hover,
+.custom-dropdown .dropdown-item:focus {
+    color: var(--color-primary); /* Cambia al rojo oscuro de tu variable general */
+    background-color: transparent; /* Evita el fondo gris por defecto de Bootstrap */
+}
+
+/* ==================== ANIMACIONES ==================== */
+/* Pequeña animación de desvanecimiento para que el submenú entre suavemente */
+@keyframes fadeIn {
+    from { 
+        opacity: 0; 
+        transform: translate(-50%, 5px); 
+    } 
+    to { 
+        opacity: 1; 
+        transform: translate(-50%, 0); 
+    }
+}
+
+/* ==================== MEGA MENÚ (COLECCIONES Y JOYAS) ==================== */
+
+/* 1. Ajuste vital: permite que los submenús ocupen todo el ancho de la barra */
+.header-catalogo .navbar .nav-item.position-static {
+    position: static !important;
+}
+
+/* 2. Comportamiento Hover: abre los Mega Menús automáticamente sin dar clic (en PC) */
+@media (min-width: 992px) {
+    .header-catalogo .dropdown-colecciones:hover > .dropdown-menu,
+    .header-catalogo .dropdown-joyas:hover > .dropdown-menu {
+        display: block;
+        margin-top: 0;
+        opacity: 1;
+        visibility: visible;
+        animation: fadeInMega 0.3s ease;
+    }
+}
+
+/* 3. Diseño general de la gran caja blanca del Mega Menú */
+.mega-menu {
+    width: 100% !important;
+    left: 0 !important; 
+    right: 0 !important;
+    transform: none !important; /* Desactiva el motor de Bootstrap que lo descentraba y mandaba a la derecha */
+    top: 100% !important;       /* Lo fuerza a alinearse justo debajo del header */
+    margin-top: 0;
+    border-radius: 0;           /* Bordes rectos y limpios */
+    background-color: #ffffff;
+    box-shadow: 0px 15px 30px rgba(0,0,0,0.05) !important; /* Sombra muy sutil */
+    border-top: 1px solid #f0f0f0 !important;              /* Delicada línea de separación */
+}
+
+/* 4. Cuadrícula matemática: fuerza exactamente 5 columnas por fila en PC (20% cada una) */
+@media (min-width: 992px) {
+    .mega-menu-col {
+        flex: 0 0 20%;
+        max-width: 20%;
+    }
+}
+
+/* 5. Estilo de las imágenes: asegura proporciones idénticas y recortes limpios */
+.mega-menu-img {
+    width: 100%;
+    height: 140px;     /* Altura fija para mantener todo alineado */
+    object-fit: cover; /* Evita que las fotos se deformen o estiren */
+    border-radius: 2px;
+}
+
+/* 6. Estilos para los títulos de cada columna (ej: BOHOO GOLDEN, ARETES) */
+.mega-menu-title {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--color-text-dark);
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+
+/* 7. Ajustes para las listas de enlaces internas */
+.mega-menu-list li {
+    margin-bottom: 6px;
+}
+
+.mega-menu-list a {
+    font-size: 0.75rem;
+    color: var(--color-text-light);
+    text-transform: none; /* Mantiene letras minúsculas normales (ej: "Ver todo") */
+    transition: color 0.3s ease;
+}
+
+/* Color de realce al pasar el mouse por un enlace interno */
+.mega-menu-list a:hover {
+    color: var(--color-primary);
+}
+
+/* 8. Animación de entrada suave (Desvanecimiento hacia arriba) */
+@keyframes fadeInMega {
+    from { 
+        opacity: 0; 
+        transform: translateY(10px); 
+    }
+    to { 
+        opacity: 1; 
+        transform: translateY(0); 
+    }
+}
+
+/* ==================== MEGA MENÚ (REGALOS - 3 COLUMNAS) ==================== */
+
+/* 1. Control del ancho de las columnas */
+.mega-menu-regalos-col {
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 320px; /* Tamaño máximo ideal para que las 3 entren centradas */
+}
+
+/* 2. Control de la imagen (más alta y ancha que las de 5 columnas) */
+.mega-menu-regalos-img {
+    width: 100%;
+    height: 200px; /* Subimos la altura de 140px a 200px para evitar que se vea aplastada */
+    object-fit: cover;
+    border-radius: 2px;
+}
+
+/* En pantallas muy grandes le damos un poco más de margen y tamaño */
+@media (min-width: 1200px) {
+    .mega-menu-regalos-col {
+        max-width: 380px;
+    }
+    .mega-menu-regalos-img {
+        height: 240px; 
+    }
+}
+
+/* ==================== PUENTE INVISIBLE PARA EL HOVER ==================== */
+/* Conecta el enlace con el submenú para evitar que desaparezca en el trayecto */
+
+@media (min-width: 992px) {
+    .navbar .dropdown-menu::before {
+        content: '';
+        position: absolute;
+        top: -25px; /* Sube para cubrir el espacio vacío */
+        left: 0;
+        width: 100%;
+        height: 25px; /* El grosor exacto de tu zona muerta */
+        background-color: transparent; /* Totalmente invisible */
+    }
+}
+
+/* ==================== PREVENIR CONFLICTO DE CLIC VS HOVER ==================== */
+
+@media (min-width: 992px) {
+    /* 1. Anula la clase que inyecta Bootstrap al hacer clic para que no se quede "pegado" */
+    .navbar .dropdown-menu.show {
+        display: none !important;
+    }
+    
+    /* 2. Fuerza a que el menú SOLO sea visible si el cursor está físicamente encima */
+    .navbar .nav-item.dropdown:hover > .dropdown-menu {
+        display: block !important;
+    }
+}
+
+/* ==================== AJUSTE DE POSICIÓN DEL LOGO ==================== */
+
+@media (min-width: 992px) {
+    /* Empuja solo el contenedor del logo hacia la derecha en PC */
+    .navbar .navbar-brand {
+        margin-left: 2.5rem; /* Ajusta este valor si lo quieres más o menos a la derecha */
+    }
+}
+
+/* ==================== AJUSTE DE POSICIÓN Y EQUILIBRIO EN DESKTOP ==================== */
+@media (min-width: 992px) {
+    
+    /* 1. Al Logo le damos un ancho fijo para que sirva de contrapeso izquierdo */
+    .navbar .navbar-brand {
+        margin-left: 2.5rem;
+        width: 150px; 
+    }
+
+    /* 2. A las redes sociales les damos EL MISMO ancho fijo para contrapeso derecho */
+    .desktop-nav-social {
+        margin-right: 2.5rem;
+        width: 150px; 
+        justify-content: flex-end; /* Empuja los iconos al extremo derecho de su propia caja */
+    }
+    
+    /* 3. Animación elegante al pasar el mouse por las redes */
+    .header-social-icon {
+        transition: transform 0.3s ease, color 0.3s ease;
+    }
+    
+    .header-social-icon:hover {
+        transform: scale(1.15); /* Efecto zoom minimalista */
+        color: #b59152 !important; /* El color dorado de tu marca. Cambia el hex si es necesario */
+    }
+}
+
+/* ==========================================================================
+   ======================== VERSIÓN MÓVIL (HASTA 991PX) =====================
+   ========================================================================== */
+
+@media (max-width: 991px) {
+    /* 1. Tamaño del panel lateral */
+    .offcanvas-end {
+        width: 80% !important; 
+        max-width: none !important; 
+    }
+
+    /* Distribución espaciada y flexible */
+    .offcanvas-body .navbar-nav {
+        height: auto !important; /* Deja que la caja crezca con el contenido */
+        flex-grow: 0 !important; /* Quitamos la camisa de fuerza del tamaño de pantalla */
+        justify-content: flex-start !important; 
+        gap: 0 !important; 
+    }
+
+    /* 2. Estilos del texto principal del menú */
+    .navbar-nav .nav-link {
+        font-size: 0.85rem;
+        color: #4a4a4a !important; 
+        padding-top: 1rem; 
+        padding-bottom: 1rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .navbar .nav-link::before { display: none; }
+
+    /* 3. TRANSFORMACIÓN A TEXTO PLANO Y FIX DE DESBORDAMIENTO */
+    .mega-menu, 
+    .custom-dropdown {
+        position: static !important; 
+        width: 100% !important;
+        box-shadow: none !important;
+        border: none !important;
+        padding: 0 0 1rem 1rem !important; 
+        background-color: transparent !important;
+        transform: none !important;
+        margin-top: 0;
+    }
+
+    /* FIX: Evitar que textos largos empujen la pantalla hacia la derecha */
+    .mega-menu, 
+    .custom-dropdown,
+    .custom-dropdown .dropdown-item,
+    .mega-menu-list a {
+        white-space: normal !important;
+        word-wrap: break-word;
+    }
+
+    .mega-menu-img,
+    .mega-menu-regalos-img {
+        display: none !important;
+    }
+
+    .mega-menu-col,
+    .mega-menu-regalos-col {
+        flex: 0 0 100%;
+        max-width: 100%;
+        margin-bottom: 0.5rem;
+    }
+
+    .mega-menu-title {
+        margin-top: 1rem;
+        font-size: 0.75rem;
+        color: #777; 
+    }
+    
+    .mega-menu-list a, 
+    .custom-dropdown .dropdown-item {
+        font-size: 0.8rem;
+        padding: 8px 0;
+        text-align: left;
+        color: #555;
+    }
+
+    /* 4. SECCIÓN INFERIOR (Redes Sociales Seguras) */
+    .mobile-nav-footer {
+        flex-shrink: 0 !important; 
+        border-top: 1px solid #f0f0f0; 
+        margin-top: auto; 
+        padding-top: 1.5rem !important;
+    }
+}
+
+/* ==================== PREVENIR SCROLL DENTRO DEL DROPDOWN EN PC ==================== */
+/* (Aseguramos que lo de arriba solo afecte a móviles, PC sigue intacto) */
+@media (min-width: 992px) {
+    .offcanvas {
+        background-color: transparent !important;
+        position: static !important;
+        display: flex !important;
+        visibility: visible !important;
+        transform: none !important;
+        flex-grow: 1;
+    }
+    .offcanvas-header, .mobile-nav-footer {
+        display: none !important;
+    }
+}

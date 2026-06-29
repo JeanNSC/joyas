@@ -1,0 +1,159 @@
+/* ==========================================================================
+   ======================== SECCIÓN FOOTER ==================================
+   ========================================================================== */
+
+.bohoo-footer {
+    background-color: #7a523a; /* Color tierra/marrón extraído de tu imagen */
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif; /* Mantiene la legibilidad limpia */
+}
+
+/* Títulos de las columnas */
+.footer-title {
+    font-size: 0.8rem;
+    letter-spacing: 2.5px;
+    font-weight: 600;
+}
+
+/* Enlaces del Footer */
+.footer-links li {
+    margin-bottom: 0.8rem;
+}
+
+.footer-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.9rem;
+    opacity: 0.9;
+    transition: opacity 0.3s ease;
+}
+
+.footer-links a:hover {
+    opacity: 0.5; /* Efecto sutil al pasar el ratón */
+}
+
+/* Texto descriptivo */
+.footer-text {
+    font-size: 0.9rem;
+    opacity: 0.9;
+    line-height: 1.6;
+}
+
+/* ==================== INPUT DE NEWSLETTER ==================== */
+
+.footer-input {
+    background-color: transparent;
+    border: none;
+    border-bottom: 1.5px solid #ffffff; /* Borde inferior blanco */
+    color: #ffffff;
+    padding: 0.5rem 2rem 0.5rem 0; /* Espacio a la derecha para que el texto no pise el icono */
+    font-size: 0.9rem;
+    outline: none;
+    border-radius: 0;
+}
+
+/* Placeholder (El texto falso del input) */
+.footer-input::placeholder {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.footer-input:focus {
+    border-bottom: 1.5px solid #ffffff; /* Mantiene el borde blanco al escribir */
+}
+
+/* Botón del Icono de Correo */
+.footer-submit-btn {
+    background: transparent;
+    border: none;
+    color: #ffffff;
+    padding: 0;
+    transition: opacity 0.3s ease;
+}
+
+.footer-submit-btn:hover {
+    opacity: 0.6;
+}
+
+/* ==================== REDES SOCIALES (FONT AWESOME) ==================== */
+
+.social-icons a {
+    color: #ffffff;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    display: inline-block; /* Asegura que el salto hacia arriba funcione perfecto */
+}
+
+.social-icons a:hover {
+    opacity: 0.7;
+    transform: translateY(-3px); /* Pequeño salto hacia arriba al pasar el ratón */
+}
+
+/* Ajuste de tamaño para los iconos de Font Awesome */
+.social-icons a i {
+    font-size: 1.3rem; 
+}
+
+/* ==================== AJUSTE DE LA FIRMA (Hecho por NavitoSC) ==================== */
+
+.fs-6 {
+    font-size: 1.2rem !important; /* Hace que el corazón sea un poco más grande y notorio */
+}
+
+/* ==========================================================================
+   ======================= ACORDEÓN FOOTER (MÓVIL) ==========================
+   ========================================================================== */
+
+@media (max-width: 767px) {
+    /* 1. Líneas finas separadoras entre secciones */
+    .footer-accordion-item {
+        border-bottom: 1px solid rgba(255, 255, 255, 0.2); /* Línea semitransparente */
+        padding-bottom: 1rem;
+        padding-top: 1rem;
+    }
+    
+    /* Quitamos el padding top del primer elemento para que se alinee bien */
+    .footer-accordion-item:first-child {
+        padding-top: 0;
+    }
+
+    /* Quitamos el borde inferior de la última sección (Newsletter) */
+    .newsletter-column {
+        border-bottom: none;
+    }
+
+    /* 2. Estilo del título para que parezca un botón interactivo */
+    .footer-title {
+        cursor: pointer;
+        padding-top: 0.5rem;
+        padding-bottom: 0.5rem;
+    }
+
+    /* 3. Animación fluida de la flechita (Chevron) */
+    .chevron-icon {
+        font-size: 0.9rem;
+        transition: transform 0.3s ease;
+    }
+
+    /* Cuando el acordeón está ABIERTO, la flecha gira 180 grados hacia arriba */
+    .footer-title[aria-expanded="true"] .chevron-icon {
+        transform: rotate(180deg);
+    }
+
+    /* 4. Espaciado interno de las listas en móvil */
+    .collapse .footer-links {
+        padding-bottom: 1rem; /* Espacio extra abajo de la lista antes de la línea */
+    }
+}
+
+/* IMPORTANTE: Forzar que SIEMPRE esté abierto en pantallas grandes (Escritorio/Tablets) */
+@media (min-width: 768px) {
+    .bohoo-footer .collapse {
+        display: block !important;
+        height: auto !important;
+        visibility: visible !important;
+    }
+    
+    /* Le quitamos el efecto "clickeable" al título en PC */
+    .footer-title {
+        cursor: default;
+    }
+}

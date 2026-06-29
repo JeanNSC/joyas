@@ -1,0 +1,63 @@
+/* ==========================================================================
+   ======================= ACORDEÓN DE PREGUNTAS ============================
+   ========================================================================== */
+
+/* Borde sutil cálido (beige/gris claro) para toda la caja */
+.bohoo-pregunta-accordion .accordion-item {
+    border: 1px solid #e8e1da; 
+    border-radius: 0;
+    background-color: transparent;
+}
+
+/* Estilo del botón (título) */
+.bohoo-pregunta-accordion .accordion-button {
+    background-color: transparent;
+    color: #333333;
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 2px;
+    padding: 1.5rem;
+    box-shadow: none;
+}
+
+/* Quitar los fondos azules o grises que pone Bootstrap al abrir */
+.bohoo-pregunta-accordion .accordion-button:not(.collapsed) {
+    color: #333333;
+    background-color: transparent;
+    box-shadow: none;
+}
+
+/* Espaciado interno del formulario */
+.bohoo-pregunta-accordion .accordion-body {
+    padding: 0 1.5rem 1.5rem 1.5rem;
+}
+
+/* --- ESTILOS DE LOS CAMPOS DEL FORMULARIO --- */
+.bohoo-pregunta-accordion .form-label {
+    font-size: 0.7rem;
+    letter-spacing: 1.5px;
+    color: #666666;
+    margin-bottom: 0.5rem;
+}
+
+.bohoo-pregunta-accordion .form-control {
+    border: 1px solid #e8e1da;
+    border-radius: 0;
+    padding: 0.7rem 1rem;
+    font-size: 0.9rem;
+    color: #333333;
+    transition: border-color 0.3s ease;
+}
+
+/* Borde un poco más oscuro al hacer clic para escribir */
+.bohoo-pregunta-accordion .form-control:focus {
+    border-color: #b59152; /* Un toque sutil del dorado/mostaza de tu marca */
+    box-shadow: none;
+}
+
+/* Texto de privacidad pequeño al final */
+.bohoo-legal-text {
+    font-size: 0.75rem;
+    line-height: 1.5;
+    letter-spacing: 0.5px;
+}

@@ -1,0 +1,213 @@
+/* ==========================================================================
+   ==================== SECCIÓN DESTACADOS & TARJETAS ======================
+   ========================================================================== */
+
+.destacados-section {
+    background-color: #ffffff;
+    padding-top: 100px;    
+    padding-bottom: 100px;
+}
+
+/* Título de la sección */
+.destacados-title {
+    font-size: 1.1rem;
+    font-weight: 500;
+    letter-spacing: 2px;
+    color: var(--color-text-dark, #333);
+}
+
+/* Botón "TODOS" */
+.btn-todos {
+    border: 1px solid #e0e0e0;
+    background-color: transparent;
+    color: #666;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    padding: 0.5rem 1.5rem;
+    border-radius: 0; /* Bordes rectos */
+    transition: all 0.3s ease;
+}
+
+.btn-todos:hover {
+    border-color: #000000; /* Solo cambia el borde a negro sólido */
+    background-color: transparent; /* Mantiene el fondo transparente */
+    color: #666; /* Mantiene el color de texto original */
+}
+
+/* Contenedor de la foto del producto */
+.product-img-wrapper {
+    background-color: #fdfaf8; /* El sutil tono beige de tu captura */
+    transition: opacity 0.3s ease;
+    cursor: pointer;
+    overflow: hidden;
+    position: relative;
+}
+
+.product-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Hace que la imagen llene el contenedor sin deformarse ni aplastarse */
+    transition: opacity 0.4s ease;
+}
+
+/* Etiqueta FINAL SALE */
+.badge {
+    background-color: #7b2422; /* Rojo oscuro premium */
+    color: #ffffff;
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+    padding: 0.4rem 0.6rem;
+    z-index: 10; /* Asegura que esté por encima de la foto */
+}
+
+.bg-sale {
+    background-color: #7b2422; /* Rojo oscuro para ofertas */
+}
+
+/* Título del producto */
+.product-title {
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    color: #4a4a4a;
+}
+
+/* Área de precios */
+.product-price {
+    font-size: 0.75rem; /* Letra pequeña y delicada */
+    letter-spacing: 0.5px;
+}
+
+/* Precio Antiguo Tachado */
+.old-price {
+    color: #888888;
+}
+
+/* Precio Nuevo */
+.new-price {
+    color: #333333;
+    font-weight: 500;
+}
+
+/* Porcentaje de Ahorro */
+.savings {
+    color: #a88461; /* Color cobre/dorado oscuro extraído de tu imagen */
+    font-weight: 500;
+}
+
+/* --- LÓGICA DEL CAMBIO DE IMAGEN --- */
+
+/* Imagen Principal (Por defecto visible) */
+.product-img-primary {
+    opacity: 1;
+    z-index: 1;
+}
+
+/* Imagen Secundaria (Por defecto oculta y absoluta encima de la principal) */
+.product-img-secondary {
+    opacity: 0;
+    z-index: 2; /* Bootstrap class 'top-0 start-0' handles positioning */
+}
+
+/* AL HACER HOVER EN LA TARJETA: Mostramos la secundaria */
+.product-card:hover .product-img-secondary {
+    opacity: 1;
+}
+
+/* --- ESTILOS DEL BOTÓN "VER" OVERLAY --- */
+
+.product-hover-overlay {
+    background-color: #000000; /* Fondo negro sólido */
+    color: #ffffff; /* Texto blanco */
+    font-size: 0.7rem; /* Letra pequeña como el título */
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 12px 0; /* Grosor vertical como en tu imagen */
+    z-index: 5; /* Por encima de las imágenes, por debajo del badge */
+    
+    /* --- EFECTO DE ENTRADA DESDE ABAJO --- */
+    transform: translateY(100%); /* Oculto completamente hacia abajo */
+    transition: transform 0.3s ease-out; /* Animación rápida y limpia */
+}
+
+/* AL HACER HOVER EN LA TARJETA: Deslizamos el botón hacia arriba */
+.product-card:hover .product-hover-overlay {
+    transform: translateY(0); /* Vuelve a su posición original */
+}
+
+/* ==========================================================================
+   ================= FIX CARRUSEL Y TEXTOS (MODO RESPONSIVO) ================
+   ========================================================================== */
+
+/* Asegura que todas las tarjetas midan lo mismo dentro del carrusel */
+.swiper-slide {
+    height: auto !important; 
+}
+
+.product-card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+@media (max-width: 991px) {
+    .destacados-section {
+        padding-top: 80px !important; 
+        padding-bottom: 80px !important;
+    }
+    
+    /* Permitir que el título ocupe dos líneas si es muy largo */
+    .product-title {
+        font-size: 0.75rem;
+        white-space: normal !important;
+        line-height: 1.4;
+    }
+    
+    /* Reducir espacio entre los precios */
+    .product-price {
+        row-gap: 4px !important;
+    }
+
+    /* NUEVO: Forzar que las fotos sean siempre cuadradas en móvil */
+    .product-img-wrapper {
+        aspect-ratio: 1 / 1;
+    }
+}
+
+/* ==========================================================================
+   ======================= SCROLLBAR CARRUSELES MÓVIL =======================
+   ========================================================================== */
+
+/* 1. Espacio extra abajo del carrusel para que la barra no pise el texto de los precios */
+.swiper {
+    padding-bottom: 25px !important;
+}
+
+/* 2. Fondo de la barra de desplazamiento (la pista gris de fondo) */
+.swiper-scrollbar {
+    background-color: #f4f0ec !important; /* Un gris/beige muy sutil */
+    height: 4px !important; /* Grosor fino y delicado como tu diseño */
+    bottom: 0px !important; /* Posición pegada abajo del contenedor */
+}
+
+/* 3. El indicador que se mueve (el pulgar) con tu color personalizado */
+.swiper-scrollbar-drag {
+    background-color: #895A44 !important; /* Tu color marrón #895A44 */
+    border-radius: 10px; /* Bordes totalmente redondeados */
+    cursor: grab;
+}
+
+.swiper-scrollbar-drag:active {
+    cursor: grabbing;
+}
+
+/* 4. OCULTAR LA BARRA EN PC (Escritorio) */
+@media (min-width: 992px) {
+    .swiper-scrollbar {
+        display: none !important; /* Desaparece por completo en pantallas grandes */
+    }
+    .swiper {
+        padding-bottom: 0 !important; /* Quitamos el espacio extra en PC para que no altere tu diseño */
+    }
+}

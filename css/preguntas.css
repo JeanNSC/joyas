@@ -1,0 +1,95 @@
+/* ==========================================================================
+   ======================= SECTION 6: PREGUNTAS FRECUENTES ==================
+   ========================================================================== */
+
+/* --- Contenedor 1: Fondo exclusivo del Título --- */
+.bohoo-faq-title-section {
+    background-color: #FFFDF8; /* Tono crema/gris sutil (diferente al blanco) */
+    /* Puedes cambiar esto al color hexadecimal que necesites */
+}
+
+/* --- Contenedor 2: Fondo exclusivo de los Acordeones --- */
+.bohoo-faq-accordion-section {
+    background-color: #ffffff; /* Fondo blanco */
+    padding-top: 2rem; /* Separación del título */
+}
+
+/* --- Títulos --- */
+.bohoo-faq-subtitle {
+    font-size: 0.9rem;
+    color: #888888;
+    letter-spacing: 1px;
+}
+
+.bohoo-faq-title {
+    font-size: 2.5rem;
+    font-weight: 300;
+    color: #4a4a4a;
+    letter-spacing: 1px;
+}
+
+/* --- Estilos del Acordeón --- */
+.bohoo-accordion .accordion-item {
+    background-color: #ffffff; /* El fondo de la caja de cada pregunta */
+    border: 1px solid #eaeaea; 
+    border-radius: 0;
+    margin-bottom: 12px; 
+    box-shadow: none;
+}
+
+.bohoo-accordion .accordion-button {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #212121;
+    font-weight: bold;
+    padding: 1.2rem 1.5rem;
+    background-color: transparent;
+    box-shadow: none !important; 
+}
+
+.bohoo-accordion .accordion-button i {
+    color: #000000;
+}
+
+.bohoo-accordion .accordion-button:not(.collapsed) {
+    color: #000000;
+    background-color: #ffffff; 
+    border-bottom: 1px solid #eaeaea; 
+}
+
+/* Cambiar la flecha por + y - */
+.bohoo-accordion .accordion-button::after {
+    background-image: none !important; 
+    content: '+'; 
+    font-size: 1.5rem;
+    font-weight: 300;
+    color: #000000;
+    transform: none !important; 
+}
+
+.bohoo-accordion .accordion-button:not(.collapsed)::after {
+    content: '-';
+}
+
+.bohoo-accordion .accordion-body {
+    font-size: 0.9rem;
+    line-height: 1.8;
+    padding: 1.5rem;
+}
+
+.bohoo-accordion .collapse:not(.show) {
+    display: none !important;
+}
+
+/* ==========================================================
+   ================ RESPONSIVE: PREGUNTAS ===================
+   ========================================================== */
+@media (max-width: 991px) {
+    .bohoo-faq-title {
+        font-size: 2rem;
+    }
+    .bohoo-accordion .accordion-button {
+        padding: 1rem;
+        font-size: 0.9rem;
+    }
+}

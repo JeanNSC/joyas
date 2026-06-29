@@ -1,0 +1,14 @@
+/* ==================== BANNER PROMOCIONAL ==================== */
+
+.promo-link {
+    overflow: hidden; /* Evita desbordes si aplicamos un zoom */
+}
+
+.promo-link img {
+    transition: opacity 0.3s ease;
+}
+
+/* Efecto visual que indica que es clickeable */
+.promo-link:hover img {
+    opacity: 0.90; /* Oscurece o aclara muy levemente la imagen al pasar el ratón */
+}

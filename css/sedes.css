@@ -1,0 +1,89 @@
+/* --- Hero Sedes --- */
+.bohoo-sedes-hero {
+    background-color: #faf9f6; /* Crema sutil del fondo */
+    min-height: 25vh; /* Altura mínima para que no se vea aplastado */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* --- Lista de Sedes (Grid) --- */
+.bohoo-sedes-list img {
+    border-radius: 0; 
+    object-fit: cover;
+    aspect-ratio: 4 / 3; 
+    transition: transform 0.5s ease;
+    
+   
+}
+
+/* Efecto de zoom sutil al pasar el mouse por la foto de la tienda */
+.bohoo-sedes-list .col-lg-6:hover img {
+    transform: scale(1.02);
+}
+
+/* Ocultar el desbordamiento del zoom para que no se salga de su caja */
+.bohoo-sedes-list .col-lg-6 {
+    overflow: hidden; 
+}
+
+.bohoo-sedes-list h3 {
+    color: #4a4a4a;
+    font-weight: 300;
+    letter-spacing: 1.5px;
+}
+
+/* --- Botones de las Sedes --- */
+.bohoo-sedes-list .btn-dark {
+    background-color: #333333;
+    border-color: #333333;
+    transition: all 0.3s ease;
+}
+
+.bohoo-sedes-list .btn-dark:hover {
+    background-color: #8B2525; /* Cambia a tu rojo primario al hacer hover */
+    border-color: #8B2525;
+}
+
+.bohoo-sedes-list .btn-outline-dark {
+    border-width: 1px;
+    transition: all 0.3s ease;
+}
+
+.bohoo-sedes-list .btn-outline-dark:hover {
+    background-color: #8B2525;
+    border-color: #8B2525;
+    color: #ffffff;
+}
+
+/* --- CTA Final (Banner Rojo) --- */
+.bohoo-sedes-cta {
+    background-color: #8B2525; /* Tu variable --color-primary */
+}
+
+.bohoo-sedes-cta .btn-light {
+    color: #8B2525 !important;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.bohoo-sedes-cta .btn-light:hover {
+    background-color: #f8f9fa; /* Un blanco más suave */
+    transform: translateY(-3px); /* El botón "flota" un poquito hacia arriba */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15); /* Sombra elegante */
+}
+
+/* ==========================================================
+   ================ RESPONSIVE ==============================
+   ========================================================== */
+@media (max-width: 991px) {
+    .bohoo-sedes-hero {
+        min-height: 20vh;
+    }
+    
+    .bohoo-sedes-list img {
+        margin-bottom: 1rem;
+        /* En celulares vuelve a ser 100% para no desperdiciar la pantalla pequeña */
+        width: 100% !important; 
+    }
+}

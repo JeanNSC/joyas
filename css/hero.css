@@ -1,0 +1,105 @@
+/* Contenedor Principal */
+.hero-section {
+    background-color: #d8d8d8; /* Color de respaldo por si la imagen tarda en cargar */
+    height: 80vh; 
+    min-height: 500px;
+}
+
+/* Control absoluto de la imagen en HTML */
+.hero-bg-img {
+    object-fit: contain; /* cover llena el espacio sin deformar. Si sigues viéndola muy grande, cámbialo a 'contain' */
+    
+    /* El encuadre que acordamos: 25% a la izquierda, 10% desde arriba */
+    object-position: 25% 10%; 
+    
+    z-index: 0; /* La mandamos al fondo */
+}
+
+.hero-top-text {
+    color: var(--color-primary);
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+}
+
+.hero-title {
+    color: var(--color-primary);
+    letter-spacing: 2px;
+}
+
+.hero-subtitle {
+    color: var(--color-primary);
+    letter-spacing: 1px;
+    font-weight: 400;
+}
+
+.btn-hero {
+    background-color: var(--color-primary);
+    color: white;
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+    border: 1px solid var(--color-primary);
+}
+
+.btn-hero:hover {
+    background-color: transparent;
+    color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+/* ==========================================================================
+   ======================== HERO RESPONSIVO (HASTA 991PX) =====================
+   ========================================================================== */
+
+@media (max-width: 991px) {
+    /* 1. Ajuste de sección */
+    .hero-section {
+        height: 60vh !important;
+        min-height: 400px;
+        overflow: hidden !important;
+        position: relative;
+    }
+
+    /* 2. Imagen desbordada hacia la izquierda */
+    .hero-bg-img {
+        position: absolute !important;
+        width: 180% !important;  /* Aumentamos el ancho para tener más rango de movimiento */
+        height: 100% !important;
+        left: -80% !important;   /* Mueve la imagen mucho más a la izquierda */
+        object-fit: cover;
+        object-position: 20% center; /* Enfoca el área izquierda de la imagen */
+        z-index: 0;
+    }
+
+    /* 3. Texto y botón alineados a la derecha */
+    .hero-section .container {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end; /* Empuja todo el contenido de texto a la derecha */
+        z-index: 1;
+        height: 100%;
+    }
+
+    .hero-section .row {
+        width: 100%;
+        justify-content: flex-end; /* Alinea la fila a la derecha */
+    }
+
+    .hero-section .col-12 {
+        text-align: right !important; /* Alinea el texto a la derecha */
+        padding-right: 1.5rem !important;
+    }
+
+    /* 4. Ajustes tipográficos para que no se amontonen */
+    .hero-title {
+        font-size: 2rem !important;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem !important;
+    }
+
+    .btn-hero {
+        padding: 0.6rem 1.5rem !important;
+        font-size: 0.8rem !important;
+    }
+}

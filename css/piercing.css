@@ -1,0 +1,12 @@
+.piercings-section {
+    background-color: #ffffff;
+    padding-top: 100px;    
+    padding-bottom: 100px; 
+}
+
+@media (max-width: 991px) {
+    .piercings-section{
+        padding-top: 80px !important; 
+        padding-bottom: 80px !important;
+    }
+}

@@ -1,0 +1,24 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* Hero Section */
+.bohoo-story-hero {
+    height: 70vh; /* Ocupa el 70% del alto de la pantalla */
+    min-height: 500px;
+}
+
+.bohoo-story-hero-content {
+    background-color: rgba(0, 0, 0, 0.3); /* Un pequeño filtro oscuro para que las letras blancas resalten sobre la foto */
+    padding: 2rem 4rem;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+/* Animaciones y utilidades de espaciado */
+.lh-lg {
+    line-height: 1.9 !important;
+}
+
+.object-fit-cover {
+    object-fit: cover;
+}

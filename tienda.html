@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden | Bohoo</title>
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link href="https://cdn.jsdelivr.net/npm/sweetalert2@11.7.3/dist/sweetalert2.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/general.css">
+    <link rel="stylesheet" href="css/preload.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/tienda-hero.css">
+    <link rel="stylesheet" href="css/tienda-cuerpo.css">
+    <link rel="stylesheet" href="css/footer.css">
+</head>
+<body class="no-scroll">
+    <!-- ========================================================================================
+                                            PRELOAD
+     =========================================================================================--> 
+    <div id="preloader">
+        <img src="img/preloader.webp" alt="Cargando Bohoo Jewelry..." class="custom-logo-loader">
+    </div>
+
+    <!-- ========================================================================================
+                                                HEADER 
+     =========================================================================================--> 
+    <header class="sticky-top bg-white border-bottom">
+        <nav class="navbar navbar-expand-lg navbar-light py-3">
+            <div class="container-fluid px-4 px-lg-5">
+                <a class="navbar-brand" href="index.html">
+                    <img src="img/logo.png" alt="Bohoo Logo" height="40" onerror="this.src='https://via.placeholder.com/120x40?text=LOGO'">
+                </a>
+                <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+                    <div class="offcanvas-header justify-content-end p-4 pb-2 border-0">
+                        <button type="button" class="btn-close shadow-none" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                    </div>
+                    <div class="offcanvas-body d-flex flex-column px-4 px-lg-0">
+                        <ul class="navbar-nav justify-content-center flex-grow-1 gap-2 gap-lg-4">
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle text-uppercase" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    Lanzamientos
+                                </a>
+                                <ul class="dropdown-menu border-0 shadow custom-dropdown">
+                                    <li><a class="dropdown-item text-uppercase" href="tienda.html">Bohoo Timeless / Style</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="nav-item dropdown position-static"> 
+                                <a class="nav-link dropdown-toggle text-uppercase" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    Colecciones
+                                </a>
+                                
+                                <div class="dropdown-menu border-0 shadow w-100 mega-menu p-4">
+                                    <div class="container-fluid">
+                                        
+                                        <div class="row g-4 mb-4">
+                                            <div class="col mega-menu-col">
+                                                <img src="img/header/colecciones/bohoo-golden.png" alt="Golden" class="img-fluid mb-3 mega-menu-img" onerror="this.src='https://via.placeholder.com/300x200?text=GOLDEN'">
+                                                <h6 class="mega-menu-title">BOHOO GOLDEN</h6>
+                                                <ul class="list-unstyled mega-menu-list">
+                                                    <li><a href="tienda.html">Ver todo</a></li>
+                                                    <li><a href="tienda.html">Collares</a></li>
+                                                    <li><a href="tienda.html">Aretes y argollas</a></li>
+                                                    <li><a href="tienda.html">Anillos</a></li>
+                                                    <li><a href="tienda.html">Pulseras</a></li>
+                                                    <li><a href="tienda.html">Sets</a></li>
+                                                </ul>
+                                            </div>
+                                            <div class="col mega-menu-col">
+                                                <img src="img/header/colecciones/bohoo-silver.png" alt="Silver" class="img-fluid mb-3 mega-menu-img" onerror="this.src='https://via.placeholder.com/300x200?text=SILVER'">
+                                                <h6 class="mega-menu-title">BOHOO SILVER</h6>
+                                                <ul class="list-unstyled mega-menu-list">
+                                                    <li><a href="tienda.html">Ver Todo</a></li>
+                                                    <li><a href="tienda.html">Collares</a></li>
+                                                    <li><a href="tienda.html">Aretes y argollas</a></li>
+                                                    <li><a href="tienda.html">Anillos</a></li>
+                                                    <li><a href="tienda.html">Pulseras</a></li>
+                                                    <li><a href="tienda.html">Sets</a></li>
+                                                </ul>
+                                            </div>
+                                            <div class="col mega-menu-col">
+                                                <img src="img/header/colecciones/bohoo-golden.png" alt="Moissanite" class="img-fluid mb-3 mega-menu-img" onerror="this.src='https://via.placeholder.com/300x200?text=MOISSANITE'">
+                                                <h6 class="mega-menu-title">BOHOO MOISSANITE</h6>
+                                                <ul class="list-unstyled mega-menu-list">
+                                                    <li><a href="tienda.html">Collares</a></li>
+                                                    <li><a href="tienda.html">Anillos</a></li>
+                                                </ul>
+                                            </div>
+                                            <div class="col mega-menu-col">
+                                                <img src="img/header/colecciones/bohoo-golden.png" alt="Essentials" class="img-fluid mb-3 mega-menu-img" onerror="this.src='https://via.placeholder.com/300x200?text=ESSENTIALS'">
+                                                <h6 class="mega-menu-title">BOHOO ESSENTIALS</h6>
+                                                <ul class="list-unstyled mega-menu-list">
+                                                    <li><a href="tienda.html">Ver todo</a></li>
+                                                    <li><a href="tienda.html">Collares</a></li>
+                                                    <li><a href="tienda.html">Aretes y Argollas</a></li>
+                                                    <li><a href="tienda.html">Pulseras</a></li>
+                                                </ul>
+                                            </div>
+                                            <div class="col mega-menu-col">
+                                                <img src="img/header/colecciones/bohoo-golden.png" alt="Artisan" class="img-fluid mb-3 mega-menu-img" onerror="this.src='https://via.placeholder.com/300x200?text=ARTISAN'">
+                                                <h6 class="mega-menu-title">BOHOO ARTISAN</h6>
+                                                <ul class="list-unstyled mega-menu-list">
+                                                    <li><a href="tienda.html">Ver Todo</a></li>
+                                                    <li><a href="tienda.html">Collares</a></li>
+                                                    <li><a href="tienda.html">Aretes</a></li>
+                                                    <li><a href="tienda.html">Pulseras</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+
+                                        <div class="row g-4">
+                                            <div class="col mega-menu-col">
+                                                <img src="img/header/colecciones/bohoo-golden.png" alt="Timeless" class="img-fluid mb-3 mega-menu-img" onerror="this.src='https://via.placeholder.com/300x200?text=TIMELESS'">
+                                                <h6 class="mega-menu-title">BOHOO TIMELESS</h6>
+                                                <ul class="list-unstyled mega-menu-list">
+                                                    <li><a href="tienda.html">Ver todo</a></li>
+                                                    <li><a href="tienda.html">Collares</a></li>
+                                                    <li><a href="tienda.html">Aretes y argollas</a></li>
+                                                    <li><a href="tienda.html">Pulseras</a></li>
+                                                    <li><a href="tienda.html">Anillos</a></li>
+                                                </ul>
+                                            </div>
+                                            <div class="col mega-menu-col">
+                                                <img src="img/header/colecciones/bohoo-golden.png" alt="Style" class="img-fluid mb-3 mega-menu-img" onerror="this.src='https://via.placeholder.com/300x200?text=STYLE'">
+                                                <h6 class="mega-menu-title">BOHOO STYLE</h6>
+                                                <ul class="list-unstyled mega-menu-list">
+                                                    <li><a href="tienda.html">Ver todo</a></li>
+                                                    <li><a href="tienda.html">Collares</a></li>
+                                                    <li><a href="tienda.html">Pulseras</a></li>
+                                                    <li><a href="tienda.html">Aretes y Earcuffs</a></li>
+                                                </ul>
+                                            </div>
+                                            <div class="col mega-menu-col">
+                                                <img src="img/header/colecciones/bohoo-golden.png" alt="Kids" class="img-fluid mb-3 mega-menu-img" onerror="this.src='https://via.placeholder.com/300x200?text=KIDS'">
+                                                <h6 class="mega-menu-title">BOHOO KIDS</h6>
+                                                <ul class="list-unstyled mega-menu-list">
+                                                    <li><a href="tienda.html">Ver todo</a></li>
+                                                    <li><a href="tienda.html">Aretes Oro 18K</a></li>
+                                                    <li><a href="tienda.html">Aretes Plata bañada en Oro 18K</a></li>
+                                                </ul>
+                                            </div>
+                                            <div class="col mega-menu-col">
+                                                <img src="img/header/colecciones/bohoo-golden.png" alt="Piercings" class="img-fluid mb-3 mega-menu-img" onerror="this.src='https://via.placeholder.com/300x200?text=PIERCINGS'">
+                                                <h6 class="mega-menu-title">BOHOO PIERCINGS</h6>
+                                                <ul class="list-unstyled mega-menu-list">
+                                                    <li><a href="tienda.html">Ver todo</a></li>
+                                                    <li><a href="tienda.html">Piercings de Oro 14K</a></li>
+                                                    <li><a href="tienda.html">Piercings de Titanio</a></li>
+                                                </ul>
+                                            </div>
+                                            <div class="col mega-menu-col">
+                                                <img src="img/header/colecciones/bohoo-golden.png" alt="Men" class="img-fluid mb-3 mega-menu-img" onerror="this.src='https://via.placeholder.com/300x200?text=MEN'">
+                                                <h6 class="mega-menu-title">BOHOO MEN</h6>
+                                                <ul class="list-unstyled mega-menu-list">
+                                                    <li><a href="tienda.html">Pulseras</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </li>
+            
+                            <li class="nav-item dropdown position-static dropdown-joyas">
+                                <a class="nav-link dropdown-toggle text-uppercase" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    Joyas
+                                </a>
+                                
+                                <div class="dropdown-menu border-0 shadow w-100 mega-menu p-4">
+                                    <div class="container-fluid">
+                                        <div class="row g-4">
+                                            
+                                            <div class="col mega-menu-col">
+                                                <img src="img/header/joyas/aretes.png" alt="Aretes" class="img-fluid mb-3 mega-menu-img" onerror="this.src='https://via.placeholder.com/300x200?text=ARETES'">
+                                                <h6 class="mega-menu-title">ARETES</h6>
+                                                <ul class="list-unstyled mega-menu-list">
+                                                    <li><a href="tienda.html">Todo Aretes</a></li>
+                                                    <li><a href="tienda.html">Argollas</a></li>
+                                                    <li><a href="tienda.html">Mini y Studs</a></li>
+                                                    <li><a href="tienda.html">Earcuff</a></li>
+                                                    <li><a href="tienda.html">Colgantes</a></li>
+                                                    <li><a href="tienda.html">Piercings</a></li>
+                                                </ul>
+                                            </div>
+
+                                            <div class="col mega-menu-col">
+                                                <img src="img/header/joyas/aretes.png" alt="Collares" class="img-fluid mb-3 mega-menu-img" onerror="this.src='https://via.placeholder.com/300x200?text=COLLARES'">
+                                                <h6 class="mega-menu-title">COLLARES</h6>
+                                                <ul class="list-unstyled mega-menu-list">
+                                                    <li><a href="#">Todo Collares</a></li>
+                                                    <li><a href="#">Cadenas</a></li>
+                                                    <li><a href="#">Chokers</a></li>
+                                                </ul>
+                                            </div>
+
+                                            <div class="col mega-menu-col">
+                                                <img src="img/header/joyas/aretes.png" alt="Pulseras" class="img-fluid mb-3 mega-menu-img" onerror="this.src='https://via.placeholder.com/300x200?text=PULSERAS'">
+                                                <h6 class="mega-menu-title">PULSERAS</h6>
+                                                <ul class="list-unstyled mega-menu-list">
+                                                    <li><a href="tienda.html">Toda Pulseras</a></li>
+                                                    <li><a href="tienda.html">Pulseras con Broche</a></li>
+                                                    <li><a href="tienda.html">Pulseras con Cordón</a></li>
+                                                    <li><a href="tienda.html">Regulables</a></li>
+                                                    <li><a href="tienda.html">Elásticas</a></li>
+                                                    <li><a href="tienda.html">Hilo</a></li>
+                                                    <li><a href="tienda.html">Puñeras</a></li>
+                                                </ul>
+                                            </div>
+
+                                            <div class="col mega-menu-col">
+                                                <img src="img/header/joyas/aretes.png" alt="Sets" class="img-fluid mb-3 mega-menu-img" onerror="this.src='https://via.placeholder.com/300x200?text=SETS'">
+                                                <h6 class="mega-menu-title">SETS</h6>
+                                                <ul class="list-unstyled mega-menu-list">
+                                                    <li><a href="tienda.html">Todo Sets</a></li>
+                                                </ul>
+                                            </div>
+
+                                            <div class="col mega-menu-col">
+                                                <img src="img/header/joyas/aretes.png" alt="Anillos" class="img-fluid mb-3 mega-menu-img" onerror="this.src='https://via.placeholder.com/300x200?text=ANILLOS'">
+                                                <h6 class="mega-menu-title">ANILLOS</h6>
+                                                <ul class="list-unstyled mega-menu-list">
+                                                    <li><a href="tienda.html">Todo Anillos</a></li>
+                                                    <li><a href="tienda.html">Anillos Regulables</a></li>
+                                                    <li><a href="tienda.html">Anillos de Compromiso</a></li>
+                                                    <li><a href="tienda.html">Anillos Slim</a></li>
+                                                </ul>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            
+                            <li class="nav-item dropdown dropdown-alta-joyeria">
+                                <a class="nav-link dropdown-toggle text-uppercase" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    Alta Joyería
+                                </a>
+                                <ul class="dropdown-menu border-0 shadow custom-dropdown">
+                                    <li><a class="dropdown-item" href="tienda.html">Bohoo Fine Oro 14k -18k</a></li>
+                                    <li><a class="dropdown-item" href="tienda.html">Bohoo Kids Oro 18k</a></li>
+                                </ul>
+                            </li>
+                            
+                            <li class="nav-item dropdown position-static">
+                                <a class="nav-link dropdown-toggle text-uppercase" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    Regalos
+                                </a>
+                                
+                                <div class="dropdown-menu border-0 shadow w-100 mega-menu p-4">
+                                    <div class="container-fluid">
+                                        
+                                        <div class="d-flex justify-content-center flex-wrap gap-4 gap-lg-5">
+                                            
+                                            <div class="mega-menu-regalos-col">
+                                                <img src="img/header/regalos/regalos.png" alt="Por Presupuesto" class="img-fluid mb-3 mega-menu-regalos-img" onerror="this.src='https://via.placeholder.com/500x350?text=PRESUPUESTO'">
+                                                <h6 class="mega-menu-title">POR PRESUPUESTO</h6>
+                                                <ul class="list-unstyled mega-menu-list">
+                                                    <li><a href="tienda.html">Menor a S/ 50</a></li>
+                                                    <li><a href="tienda.html">Menores a S/ 100</a></li>
+                                                    <li><a href="tienda.html">Mayor a S/ 100</a></li>
+                                                </ul>
+                                            </div>
+
+                                            <div class="mega-menu-regalos-col">
+                                                <img src="img/header/regalos/regalos.png" alt="Ocasiones" class="img-fluid mb-3 mega-menu-regalos-img" onerror="this.src='https://via.placeholder.com/500x350?text=OCASIONES'">
+                                                <h6 class="mega-menu-title">OCASIONES</h6>
+                                                <ul class="list-unstyled mega-menu-list">
+                                                    <li><a href="tienda.html">Joyas para niñas</a></li>
+                                                    <li><a href="tienda.html">Joyas de compromiso</a></li>
+                                                    <li><a href="tienda.html">Joyas para el</a></li>
+                                                </ul>
+                                            </div>
+
+                                            <div class="mega-menu-regalos-col">
+                                                <img src="img/header/regalos/regalos.png" alt="Personalizados" class="img-fluid mb-3 mega-menu-regalos-img" onerror="this.src='https://via.placeholder.com/500x350?text=PERSONALIZADOS'">
+                                                <h6 class="mega-menu-title">PERSONALIZADOS</h6>
+                                                <ul class="list-unstyled mega-menu-list">
+                                                    <li><a href="tienda.html">Joyas Grabadas</a></li>
+                                                    <li><a href="tienda.html">Joyas de Iniciales</a></li>
+                                                    <li><a href="tienda.html">Joyas Signo Zodiaco</a></li>
+                                                    <li><a href="tienda.html">Joyeros y otros</a></li>
+                                                </ul>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            
+                            <li class="nav-item dropdown position-static dropdown-mundo">
+                                <a class="nav-link dropdown-toggle text-uppercase" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    Mundo Bohoo
+                                </a>
+                                
+                                <div class="dropdown-menu border-0 shadow w-100 mega-menu p-5">
+                                    <div class="container-fluid">
+                                        
+                                        <div class="row g-5 justify-content-center">
+                                            
+                                            <div class="col-12 col-md-4 col-lg-3">
+                                                <h6 class="mega-menu-title">TIENDAS & EXPERIENCIAS</h6>
+                                                <ul class="list-unstyled mega-menu-list">
+                                                    <li><a href="sedes.html">Encuentra tu tienda</a></li>
+                                                    <li><a href="piercing-studio.html">Piercing Instore</a></li>
+                                                </ul>
+                                            </div>
+
+                                            <div class="col-12 col-md-4 col-lg-3">
+                                                <h6 class="mega-menu-title">SOBRE NOSOTROS</h6>
+                                                <ul class="list-unstyled mega-menu-list">
+                                                    <li><a href="nosotros.html">Nuestra Historia</a></li>
+                                                </ul>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                </div>          
+                            </li>
+                            
+                            <li class="nav-item">
+                                <a class="nav-link text-uppercase" href="piercing-studio.html">Piercing Studio</a>
+                            </li>
+                        </ul>
+                        <div class="mobile-nav-footer mt-auto pt-3 pb-4 d-lg-none">
+                            <div class="d-flex justify-content-center flex-wrap gap-4 px-4">
+                                <a href="https://www.facebook.com/jeanpaul.sinticala" target="_blank" class="text-dark fs-5"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="https://www.facebook.com/jeanpaul.sinticala" target="_blank" class="text-dark fs-5"><i class="fa-brands fa-facebook-f"></i></a>
+                                <a href="https://www.facebook.com/jeanpaul.sinticala" target="_blank" class="text-dark fs-5"><i class="fa-brands fa-youtube"></i></a>
+                                <a href="https://www.facebook.com/jeanpaul.sinticala" target="_blank" class="text-dark fs-5"><i class="fa-brands fa-tiktok"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>  
+                <div class="desktop-nav-social d-none d-lg-flex align-items-center gap-3">
+                    <a href="https://www.facebook.com/jeanpaul.sinticala" target="_blank" class="text-dark fs-5 header-social-icon"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/jeanpaul.sinticala" target="_blank" class="text-dark fs-5 header-social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.facebook.com/jeanpaul.sinticala" target="_blank" class="text-dark fs-5 header-social-icon"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="https://www.facebook.com/jeanpaul.sinticala" target="_blank" class="text-dark fs-5 header-social-icon"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="overflow-hidden">
+  
+        <!-- ========================================================================================
+                                            HERO SEDES 
+        =========================================================================================--> 
+        <section class="bohoo-tienda-hero position-relative">
+            <img src="img/tienda/tienda-banner.png" class="w-100 h-100 object-fit-cover position-absolute top-0 start-0 z-n1" alt="Bohoo Golden">
+            <div class="bohoo-tienda-hero-overlay position-absolute bottom-0 start-0 w-100 h-50"></div>
+            <div class="container h-100 d-flex align-items-end pb-4 pb-md-5">
+                <h1 class="bohoo-tienda-title text-white text-uppercase mb-0 position-relative z-1" data-aos="fade-up">Bohoo Golden</h1>
+            </div>
+        </section>
+
+        <!-- ========================================================================================
+                                            CUERPO TIENDA
+        =========================================================================================--> 
+        <section class="bohoo-tienda-cuerpo py-5 bg-white">
+            <div class="container-fluid px-4 px-lg-5">
+                <div class="row">
+                    
+                    <div class="col-12 d-lg-none mb-4">
+                        <button class="btn btn-outline-dark w-100 rounded-0 text-uppercase" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasFiltros">
+                            <i class="bi bi-sliders me-2"></i> Filtrar Productos
+                        </button>
+                    </div>
+
+                    <div class="col-lg-3 offcanvas-lg offcanvas-start" tabindex="-1" id="offcanvasFiltros">
+                        <div class="offcanvas-header d-lg-none border-bottom">
+                            <h5 class="offcanvas-title text-uppercase" style="letter-spacing: 1px;">Filtros</h5>
+                            <button type="button" class="btn-close shadow-none" data-bs-dismiss="offcanvas" data-bs-target="#offcanvasFiltros"></button>
+                        </div>
+                        
+                        <div class="offcanvas-body d-block pt-3 pt-lg-0 pe-lg-4">
+                            <div class="accordion bohoo-filters-accordion" id="accordionFiltros">
+                                
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed shadow-none text-uppercase" type="button" data-bs-toggle="collapse" data-bs-target="#filtro1" aria-expanded="false">
+                                            Disponibilidad
+                                        </button>
+                                    </h2>
+                                    <div id="filtro1" class="accordion-collapse collapse">
+                                        <div class="accordion-body pb-4 pt-1">
+                                            <div class="form-check bohoo-custom-check">
+                                                <input class="form-check-input custom-checkbox shadow-none" type="checkbox" id="disp1">
+                                                <label class="form-check-label" for="disp1">En existencia (133)</label>
+                                            </div>
+                                            <div class="form-check bohoo-custom-check">
+                                                <input class="form-check-input custom-checkbox shadow-none" type="checkbox" id="disp2">
+                                                <label class="form-check-label" for="disp2">Agotado (94)</label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed shadow-none text-uppercase" type="button" data-bs-toggle="collapse" data-bs-target="#filtro2" aria-expanded="false">
+                                            Precio
+                                        </button>
+                                    </h2>
+                                    <div id="filtro2" class="accordion-collapse collapse">
+                                        <div class="accordion-body pb-4 pt-2">
+                                            
+                                            <div class="d-flex justify-content-between mb-3 bohoo-price-labels">
+                                                <span id="priceMinLabel">S/0.00 PEN</span>
+                                                <span id="priceMaxLabel">S/489.00 PEN</span>
+                                            </div>
+
+                                            <div class="bohoo-range-slider">
+                                                <!-- El fondo gris claro (Exterior) -->
+                                                <div class="bohoo-slider-track"></div>
+                                                <!-- El centro oscuro dinámico (Interior) -->
+                                                <div class="bohoo-slider-fill" id="sliderFill"></div>
+                                                <!-- Los controles invisibles -->
+                                                <input type="range" min="0" max="489" value="0" id="sliderMin" class="bohoo-range-input">
+                                                <input type="range" min="0" max="489" value="489" id="sliderMax" class="bohoo-range-input">
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed shadow-none text-uppercase" type="button" data-bs-toggle="collapse" data-bs-target="#filtro3" aria-expanded="false">
+                                            Tipo de Producto
+                                        </button>
+                                    </h2>
+                                    <div id="filtro3" class="accordion-collapse collapse">
+                                        <div class="accordion-body pb-4 pt-1">
+                                            
+                                            <div class="form-check bohoo-custom-check">
+                                                <input class="form-check-input custom-checkbox shadow-none" type="checkbox" id="tipo1">
+                                                <label class="form-check-label" for="tipo1">Anillos (27)</label>
+                                            </div>
+                                            
+                                            <div class="form-check bohoo-custom-check">
+                                                <input class="form-check-input custom-checkbox shadow-none" type="checkbox" id="tipo2">
+                                                <label class="form-check-label" for="tipo2">Aretes (81)</label>
+                                            </div>
+                                            
+                                            <div class="form-check bohoo-custom-check">
+                                                <input class="form-check-input custom-checkbox shadow-none" type="checkbox" id="tipo3">
+                                                <label class="form-check-label" for="tipo3">Collares (72)</label>
+                                            </div>
+                                            
+                                            <div class="form-check bohoo-custom-check">
+                                                <input class="form-check-input custom-checkbox shadow-none" type="checkbox" id="tipo4">
+                                                <label class="form-check-label" for="tipo4">Extensores (1)</label>
+                                            </div>
+                                            
+                                            <div class="form-check bohoo-custom-check">
+                                                <input class="form-check-input custom-checkbox shadow-none" type="checkbox" id="tipo5">
+                                                <label class="form-check-label" for="tipo5">Pulseras (23)</label>
+                                            </div>
+                                            
+                                            <div class="form-check bohoo-custom-check">
+                                                <input class="form-check-input custom-checkbox shadow-none" type="checkbox" id="tipo6">
+                                                <label class="form-check-label" for="tipo6">Sets (9)</label>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed shadow-none text-uppercase" type="button" data-bs-toggle="collapse" data-bs-target="#filtro4" aria-expanded="false">
+                                            Material
+                                        </button>
+                                    </h2>
+                                    <div id="filtro4" class="accordion-collapse collapse">
+                                        <div class="accordion-body pb-4 pt-1">
+                                            
+                                            <div class="form-check bohoo-custom-check">
+                                                <input class="form-check-input custom-checkbox shadow-none flex-shrink-0" type="checkbox" id="mat1">
+                                                <label class="form-check-label" for="mat1" style="line-height: 1.5;">
+                                                    Joyas en Plata Bañada en Oro (213)
+                                                </label>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-lg-9">
+                        
+                        <div class="d-flex justify-content-between align-items-center mb-4 pb-3 border-bottom">
+                            <span class="text-muted" style="font-size: 0.9rem;">248 artículos</span>
+                            <div class="d-flex align-items-center">
+                                <select class="form-select bohoo-sort-select shadow-none rounded-0">
+                                    <option selected>Características</option>
+                                    <option value="1">Precio: Menor a Mayor</option>
+                                    <option value="2">Precio: Mayor a Menor</option>
+                                    <option value="3">Más Recientes</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- ==========================================
+                                    GRID DE PRODUCTOS
+                        =========================================== -->
+                        <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-4">
+                            
+                            <!-- PRODUCT 1 -->
+                            <div class="col">
+                                <a href="detalle-tienda.html" class="text-decoration-none bohoo-product-card">
+                                    <div class="bohoo-product-image-container position-relative mb-3 overflow-hidden"> 
+                                        <img src="img/productos/producto1.webp" class="img-fluid w-100 product-img-main" alt="Pulsera Dafne">
+                                        <img src="img/productos/producto2.webp" class="img-fluid w-100 product-img-hover position-absolute top-0 start-0 h-100 object-fit-cover" alt="Pulsera Dafne Uso">
+                                        <div class="bohoo-btn-ver position-absolute bottom-0 start-0 w-100 text-center py-3 text-uppercase fw-semibold">
+                                            Ver
+                                        </div>
+                                    </div>
+                                    <h3 class="bohoo-product-title text-uppercase text-muted mb-1">Pulsera Dafne - 9840</h3>
+                                    <p class="bohoo-product-price text-dark mb-0">S/59.90 PEN</p>
+                                </a>
+                            </div>
+                            <!-- PRODUCT 2 -->
+                            <div class="col">
+                                <a href="detalle-tienda.html" class="text-decoration-none bohoo-product-card">
+                                    <div class="bohoo-product-image-container position-relative mb-3 overflow-hidden"> 
+                                        <img src="img/productos/producto1.webp" class="img-fluid w-100 product-img-main" alt="Pulsera Dafne">
+                                        <img src="img/productos/producto2.webp" class="img-fluid w-100 product-img-hover position-absolute top-0 start-0 h-100 object-fit-cover" alt="Pulsera Dafne Uso">
+                                        <div class="bohoo-btn-ver position-absolute bottom-0 start-0 w-100 text-center py-3 text-uppercase fw-semibold">
+                                            Ver
+                                        </div>
+                                    </div>
+                                    <h3 class="bohoo-product-title text-uppercase text-muted mb-1">Pulsera Dafne - 9840</h3>
+                                    <p class="bohoo-product-price text-dark mb-0">S/59.90 PEN</p>
+                                </a>
+                            </div>
+                            <!-- PRODUCT 3 -->
+                            <div class="col">
+                                <a href="detalle-tienda.html" class="text-decoration-none bohoo-product-card">
+                                    <div class="bohoo-product-image-container position-relative mb-3 overflow-hidden"> 
+                                        <img src="img/productos/producto1.webp" class="img-fluid w-100 product-img-main" alt="Pulsera Dafne">
+                                        <img src="img/productos/producto2.webp" class="img-fluid w-100 product-img-hover position-absolute top-0 start-0 h-100 object-fit-cover" alt="Pulsera Dafne Uso">
+                                        <div class="bohoo-btn-ver position-absolute bottom-0 start-0 w-100 text-center py-3 text-uppercase fw-semibold">
+                                            Ver
+                                        </div>
+                                    </div>
+                                    <h3 class="bohoo-product-title text-uppercase text-muted mb-1">Pulsera Dafne - 9840</h3>
+                                    <p class="bohoo-product-price text-dark mb-0">S/59.90 PEN</p>
+                                </a>
+                            </div>
+                            <!-- PRODUCT 4 -->
+                            <div class="col">
+                                <a href="detalle-tienda.html" class="text-decoration-none bohoo-product-card">
+                                    <div class="bohoo-product-image-container position-relative mb-3 overflow-hidden"> 
+                                        <img src="img/productos/producto1.webp" class="img-fluid w-100 product-img-main" alt="Pulsera Dafne">
+                                        <img src="img/productos/producto2.webp" class="img-fluid w-100 product-img-hover position-absolute top-0 start-0 h-100 object-fit-cover" alt="Pulsera Dafne Uso">
+                                        <div class="bohoo-btn-ver position-absolute bottom-0 start-0 w-100 text-center py-3 text-uppercase fw-semibold">
+                                            Ver
+                                        </div>
+                                    </div>
+                                    <h3 class="bohoo-product-title text-uppercase text-muted mb-1">Pulsera Dafne - 9840</h3>
+                                    <p class="bohoo-product-price text-dark mb-0">S/59.90 PEN</p>
+                                </a>
+                            </div>
+                            <!-- PRODUCT 5 -->
+                            <div class="col">
+                                <a href="detalle-tienda.html" class="text-decoration-none bohoo-product-card">
+                                    <div class="bohoo-product-image-container position-relative mb-3 overflow-hidden"> 
+                                        <img src="img/productos/producto1.webp" class="img-fluid w-100 product-img-main" alt="Pulsera Dafne">
+                                        <img src="img/productos/producto2.webp" class="img-fluid w-100 product-img-hover position-absolute top-0 start-0 h-100 object-fit-cover" alt="Pulsera Dafne Uso">
+                                        <div class="bohoo-btn-ver position-absolute bottom-0 start-0 w-100 text-center py-3 text-uppercase fw-semibold">
+                                            Ver
+                                        </div>
+                                    </div>
+                                    <h3 class="bohoo-product-title text-uppercase text-muted mb-1">Pulsera Dafne - 9840</h3>
+                                    <p class="bohoo-product-price text-dark mb-0">S/59.90 PEN</p>
+                                </a>
+                            </div>
+                            <!-- PRODUCT 6 -->
+                            <div class="col">
+                                <a href="detalle-tienda.html" class="text-decoration-none bohoo-product-card">
+                                    <div class="bohoo-product-image-container position-relative mb-3 overflow-hidden">
+                                        <img src="img/productos/producto1.webp" class="img-fluid w-100 product-img-main" alt="Pulsera Dafne">
+                                        <img src="img/productos/producto2.webp" class="img-fluid w-100 product-img-hover position-absolute top-0 start-0 h-100 object-fit-cover" alt="Pulsera Dafne Uso">
+                                        <div class="bohoo-btn-ver position-absolute bottom-0 start-0 w-100 text-center py-3 text-uppercase fw-semibold">
+                                            Ver
+                                        </div>
+                                        <div class="bohoo-new-badge position-absolute top-0 end-0 text-uppercase fw-semibold">
+                                            New
+                                        </div>
+                                    </div>
+                                    <h3 class="bohoo-product-title text-uppercase text-muted mb-1">Pulsera Dafne - 9840</h3>
+                                    <p class="bohoo-product-price text-dark mb-0">S/59.90 PEN</p>
+                                </a>
+                            </div>
+                            <!-- PRODUCT 7 -->
+                            <div class="col">
+                                <a href="detalle-tienda.html" class="text-decoration-none bohoo-product-card">
+                                    <div class="bohoo-product-image-container position-relative mb-3 overflow-hidden">
+                                        <img src="img/productos/producto1.webp" class="img-fluid w-100 product-img-main" alt="Pulsera Dafne">
+                                        <img src="img/productos/producto2.webp" class="img-fluid w-100 product-img-hover position-absolute top-0 start-0 h-100 object-fit-cover" alt="Pulsera Dafne Uso">
+                                        <div class="bohoo-btn-ver position-absolute bottom-0 start-0 w-100 text-center py-3 text-uppercase fw-semibold">
+                                            Ver
+                                        </div>
+                                        <div class="bohoo-new-badge position-absolute top-0 end-0 text-uppercase fw-semibold">
+                                            New
+                                        </div>
+                                    </div>
+                                    <h3 class="bohoo-product-title text-uppercase text-muted mb-1">Pulsera Dafne - 9840</h3>
+                                    <p class="bohoo-product-price text-dark mb-0">S/59.90 PEN</p>
+                                </a>
+                            </div>
+                            <!-- PRODUCT 8 -->
+                            <div class="col">
+                                <a href="detalle-tienda.html" class="text-decoration-none bohoo-product-card">
+                                    <div class="bohoo-product-image-container position-relative mb-3 overflow-hidden">
+                                        <img src="img/productos/producto1.webp" class="img-fluid w-100 product-img-main" alt="Pulsera Dafne">
+                                        <img src="img/productos/producto2.webp" class="img-fluid w-100 product-img-hover position-absolute top-0 start-0 h-100 object-fit-cover" alt="Pulsera Dafne Uso">
+                                        <div class="bohoo-btn-ver position-absolute bottom-0 start-0 w-100 text-center py-3 text-uppercase fw-semibold">
+                                            Ver
+                                        </div>
+                                        <div class="bohoo-final-sale-badge position-absolute top-0 end-0 text-uppercase fw-semibold">
+                                            Final Sale
+                                        </div>
+                                    </div>                                    
+                                    <h3 class="bohoo-product-title text-uppercase text-muted mb-1">Pulsera Dafne - 9840</h3>                                   
+                                    <div class="d-flex align-items-center flex-wrap gap-2 bohoo-promo-prices">
+                                        <span class="bohoo-price-old text-decoration-line-through text-muted">S/149.00 PEN</span>
+                                        <span class="bohoo-price-new text-dark">S/59.90 PEN</span>
+                                        <span class="bohoo-price-savings">Ahorras 60%</span>
+                                    </div>
+                                </a>
+                            </div>
+                            <!-- PRODUCT 9 -->
+                            <div class="col">
+                                <a href="detalle-tienda.html" class="text-decoration-none bohoo-product-card">
+                                    <div class="bohoo-product-image-container position-relative mb-3 overflow-hidden">                                        
+                                        <img src="img/productos/producto1.webp" class="img-fluid w-100 product-img-main" alt="Pulsera Dafne">                     
+                                        <img src="img/productos/producto2.webp" class="img-fluid w-100 product-img-hover position-absolute top-0 start-0 h-100 object-fit-cover" alt="Pulsera Dafne Uso">                                      
+                                        <div class="bohoo-btn-ver position-absolute bottom-0 start-0 w-100 text-center py-3 text-uppercase fw-semibold">
+                                            Ver
+                                        </div>
+                                        <div class="bohoo-final-sale-badge position-absolute top-0 end-0 text-uppercase fw-semibold">
+                                            Final Sale
+                                        </div>
+                                    </div>                                 
+                                    <h3 class="bohoo-product-title text-uppercase text-muted mb-1">Pulsera Dafne - 9840</h3>                              
+                                    <div class="d-flex align-items-center flex-wrap gap-2 bohoo-promo-prices">
+                                        <span class="bohoo-price-old text-decoration-line-through text-muted">S/149.00 PEN</span>
+                                        <span class="bohoo-price-new text-dark">S/59.90 PEN</span>
+                                        <span class="bohoo-price-savings">Ahorras 60%</span>
+                                    </div>
+                                </a>
+                            </div>
+
+                            <!-- PRODUCT 1 -->
+                            <div class="col">
+                                <a href="detalle-tienda.html" class="text-decoration-none bohoo-product-card">
+                                    <div class="bohoo-product-image-container position-relative mb-3 overflow-hidden"> 
+                                        <img src="img/productos/producto1.webp" class="img-fluid w-100 product-img-main" alt="Pulsera Dafne">
+                                        <img src="img/productos/producto2.webp" class="img-fluid w-100 product-img-hover position-absolute top-0 start-0 h-100 object-fit-cover" alt="Pulsera Dafne Uso">
+                                        <div class="bohoo-btn-ver position-absolute bottom-0 start-0 w-100 text-center py-3 text-uppercase fw-semibold">
+                                            Ver
+                                        </div>
+                                    </div>
+                                    <h3 class="bohoo-product-title text-uppercase text-muted mb-1">Pulsera Dafne - 9840</h3>
+                                    <p class="bohoo-product-price text-dark mb-0">S/59.90 PEN</p>
+                                </a>
+                            </div>
+                            <!-- PRODUCT 2 -->
+                            <div class="col">
+                                <a href="detalle-tienda.html" class="text-decoration-none bohoo-product-card">
+                                    <div class="bohoo-product-image-container position-relative mb-3 overflow-hidden"> 
+                                        <img src="img/productos/producto1.webp" class="img-fluid w-100 product-img-main" alt="Pulsera Dafne">
+                                        <img src="img/productos/producto2.webp" class="img-fluid w-100 product-img-hover position-absolute top-0 start-0 h-100 object-fit-cover" alt="Pulsera Dafne Uso">
+                                        <div class="bohoo-btn-ver position-absolute bottom-0 start-0 w-100 text-center py-3 text-uppercase fw-semibold">
+                                            Ver
+                                        </div>
+                                    </div>
+                                    <h3 class="bohoo-product-title text-uppercase text-muted mb-1">Pulsera Dafne - 9840</h3>
+                                    <p class="bohoo-product-price text-dark mb-0">S/59.90 PEN</p>
+                                </a>
+                            </div>
+                            <!-- PRODUCT 3 -->
+                            <div class="col">
+                                <a href="detalle-tienda.html" class="text-decoration-none bohoo-product-card">
+                                    <div class="bohoo-product-image-container position-relative mb-3 overflow-hidden"> 
+                                        <img src="img/productos/producto1.webp" class="img-fluid w-100 product-img-main" alt="Pulsera Dafne">
+                                        <img src="img/productos/producto2.webp" class="img-fluid w-100 product-img-hover position-absolute top-0 start-0 h-100 object-fit-cover" alt="Pulsera Dafne Uso">
+                                        <div class="bohoo-btn-ver position-absolute bottom-0 start-0 w-100 text-center py-3 text-uppercase fw-semibold">
+                                            Ver
+                                        </div>
+                                    </div>
+                                    <h3 class="bohoo-product-title text-uppercase text-muted mb-1">Pulsera Dafne - 9840</h3>
+                                    <p class="bohoo-product-price text-dark mb-0">S/59.90 PEN</p>
+                                </a>
+                            </div>
+                            <!-- PRODUCT 4 -->
+                            <div class="col">
+                                <a href="detalle-tienda.html" class="text-decoration-none bohoo-product-card">
+                                    <div class="bohoo-product-image-container position-relative mb-3 overflow-hidden"> 
+                                        <img src="img/productos/producto1.webp" class="img-fluid w-100 product-img-main" alt="Pulsera Dafne">
+                                        <img src="img/productos/producto2.webp" class="img-fluid w-100 product-img-hover position-absolute top-0 start-0 h-100 object-fit-cover" alt="Pulsera Dafne Uso">
+                                        <div class="bohoo-btn-ver position-absolute bottom-0 start-0 w-100 text-center py-3 text-uppercase fw-semibold">
+                                            Ver
+                                        </div>
+                                    </div>
+                                    <h3 class="bohoo-product-title text-uppercase text-muted mb-1">Pulsera Dafne - 9840</h3>
+                                    <p class="bohoo-product-price text-dark mb-0">S/59.90 PEN</p>
+                                </a>
+                            </div>
+                            <!-- PRODUCT 5 -->
+                            <div class="col">
+                                <a href="detalle-tienda.html" class="text-decoration-none bohoo-product-card">
+                                    <div class="bohoo-product-image-container position-relative mb-3 overflow-hidden"> 
+                                        <img src="img/productos/producto1.webp" class="img-fluid w-100 product-img-main" alt="Pulsera Dafne">
+                                        <img src="img/productos/producto2.webp" class="img-fluid w-100 product-img-hover position-absolute top-0 start-0 h-100 object-fit-cover" alt="Pulsera Dafne Uso">
+                                        <div class="bohoo-btn-ver position-absolute bottom-0 start-0 w-100 text-center py-3 text-uppercase fw-semibold">
+                                            Ver
+                                        </div>
+                                    </div>
+                                    <h3 class="bohoo-product-title text-uppercase text-muted mb-1">Pulsera Dafne - 9840</h3>
+                                    <p class="bohoo-product-price text-dark mb-0">S/59.90 PEN</p>
+                                </a>
+                            </div>
+                            <!-- PRODUCT 6 -->
+                            <div class="col">
+                                <a href="detalle-tienda.html" class="text-decoration-none bohoo-product-card">
+                                    <div class="bohoo-product-image-container position-relative mb-3 overflow-hidden">
+                                        <img src="img/productos/producto1.webp" class="img-fluid w-100 product-img-main" alt="Pulsera Dafne">
+                                        <img src="img/productos/producto2.webp" class="img-fluid w-100 product-img-hover position-absolute top-0 start-0 h-100 object-fit-cover" alt="Pulsera Dafne Uso">
+                                        <div class="bohoo-btn-ver position-absolute bottom-0 start-0 w-100 text-center py-3 text-uppercase fw-semibold">
+                                            Ver
+                                        </div>
+                                        <div class="bohoo-new-badge position-absolute top-0 end-0 text-uppercase fw-semibold">
+                                            New
+                                        </div>
+                                    </div>
+                                    <h3 class="bohoo-product-title text-uppercase text-muted mb-1">Pulsera Dafne - 9840</h3>
+                                    <p class="bohoo-product-price text-dark mb-0">S/59.90 PEN</p>
+                                </a>
+                            </div>
+                            <!-- PRODUCT 7 -->
+                            <div class="col">
+                                <a href="detalle-tienda.html" class="text-decoration-none bohoo-product-card">
+                                    <div class="bohoo-product-image-container position-relative mb-3 overflow-hidden">
+                                        <img src="img/productos/producto1.webp" class="img-fluid w-100 product-img-main" alt="Pulsera Dafne">
+                                        <img src="img/productos/producto2.webp" class="img-fluid w-100 product-img-hover position-absolute top-0 start-0 h-100 object-fit-cover" alt="Pulsera Dafne Uso">
+                                        <div class="bohoo-btn-ver position-absolute bottom-0 start-0 w-100 text-center py-3 text-uppercase fw-semibold">
+                                            Ver
+                                        </div>
+                                        <div class="bohoo-new-badge position-absolute top-0 end-0 text-uppercase fw-semibold">
+                                            New
+                                        </div>
+                                    </div>
+                                    <h3 class="bohoo-product-title text-uppercase text-muted mb-1">Pulsera Dafne - 9840</h3>
+                                    <p class="bohoo-product-price text-dark mb-0">S/59.90 PEN</p>
+                                </a>
+                            </div>
+                            <!-- PRODUCT 8 -->
+                            <div class="col">
+                                <a href="detalle-tienda.html" class="text-decoration-none bohoo-product-card">
+                                    <div class="bohoo-product-image-container position-relative mb-3 overflow-hidden">
+                                        <img src="img/productos/producto1.webp" class="img-fluid w-100 product-img-main" alt="Pulsera Dafne">
+                                        <img src="img/productos/producto2.webp" class="img-fluid w-100 product-img-hover position-absolute top-0 start-0 h-100 object-fit-cover" alt="Pulsera Dafne Uso">
+                                        <div class="bohoo-btn-ver position-absolute bottom-0 start-0 w-100 text-center py-3 text-uppercase fw-semibold">
+                                            Ver
+                                        </div>
+                                        <div class="bohoo-final-sale-badge position-absolute top-0 end-0 text-uppercase fw-semibold">
+                                            Final Sale
+                                        </div>
+                                    </div>                                    
+                                    <h3 class="bohoo-product-title text-uppercase text-muted mb-1">Pulsera Dafne - 9840</h3>                                   
+                                    <div class="d-flex align-items-center flex-wrap gap-2 bohoo-promo-prices">
+                                        <span class="bohoo-price-old text-decoration-line-through text-muted">S/149.00 PEN</span>
+                                        <span class="bohoo-price-new text-dark">S/59.90 PEN</span>
+                                        <span class="bohoo-price-savings">Ahorras 60%</span>
+                                    </div>
+                                </a>
+                            </div>
+                            <!-- PRODUCT 9 -->
+                            <div class="col">
+                                <a href="detalle-tienda.html" class="text-decoration-none bohoo-product-card">
+                                    <div class="bohoo-product-image-container position-relative mb-3 overflow-hidden">                                        
+                                        <img src="img/productos/producto1.webp" class="img-fluid w-100 product-img-main" alt="Pulsera Dafne">                     
+                                        <img src="img/productos/producto2.webp" class="img-fluid w-100 product-img-hover position-absolute top-0 start-0 h-100 object-fit-cover" alt="Pulsera Dafne Uso">                                      
+                                        <div class="bohoo-btn-ver position-absolute bottom-0 start-0 w-100 text-center py-3 text-uppercase fw-semibold">
+                                            Ver
+                                        </div>
+                                        <div class="bohoo-final-sale-badge position-absolute top-0 end-0 text-uppercase fw-semibold">
+                                            Final Sale
+                                        </div>
+                                    </div>                                 
+                                    <h3 class="bohoo-product-title text-uppercase text-muted mb-1">Pulsera Dafne - 9840</h3>                              
+                                    <div class="d-flex align-items-center flex-wrap gap-2 bohoo-promo-prices">
+                                        <span class="bohoo-price-old text-decoration-line-through text-muted">S/149.00 PEN</span>
+                                        <span class="bohoo-price-new text-dark">S/59.90 PEN</span>
+                                        <span class="bohoo-price-savings">Ahorras 60%</span>
+                                    </div>
+                                </a>
+                            </div>
+                             <!-- PRODUCT 5 -->
+                            <div class="col">
+                                <a href="detalle-tienda.html" class="text-decoration-none bohoo-product-card">
+                                    <div class="bohoo-product-image-container position-relative mb-3 overflow-hidden"> 
+                                        <img src="img/productos/producto1.webp" class="img-fluid w-100 product-img-main" alt="Pulsera Dafne">
+                                        <img src="img/productos/producto2.webp" class="img-fluid w-100 product-img-hover position-absolute top-0 start-0 h-100 object-fit-cover" alt="Pulsera Dafne Uso">
+                                        <div class="bohoo-btn-ver position-absolute bottom-0 start-0 w-100 text-center py-3 text-uppercase fw-semibold">
+                                            Ver
+                                        </div>
+                                    </div>
+                                    <h3 class="bohoo-product-title text-uppercase text-muted mb-1">Pulsera Dafne - 9840</h3>
+                                    <p class="bohoo-product-price text-dark mb-0">S/59.90 PEN</p>
+                                </a>
+                            </div>
+                            <!-- PRODUCT 6 -->
+                            <div class="col">
+                                <a href="detalle-tienda.html" class="text-decoration-none bohoo-product-card">
+                                    <div class="bohoo-product-image-container position-relative mb-3 overflow-hidden">
+                                        <img src="img/productos/producto1.webp" class="img-fluid w-100 product-img-main" alt="Pulsera Dafne">
+                                        <img src="img/productos/producto2.webp" class="img-fluid w-100 product-img-hover position-absolute top-0 start-0 h-100 object-fit-cover" alt="Pulsera Dafne Uso">
+                                        <div class="bohoo-btn-ver position-absolute bottom-0 start-0 w-100 text-center py-3 text-uppercase fw-semibold">
+                                            Ver
+                                        </div>
+                                        <div class="bohoo-new-badge position-absolute top-0 end-0 text-uppercase fw-semibold">
+                                            New
+                                        </div>
+                                    </div>
+                                    <h3 class="bohoo-product-title text-uppercase text-muted mb-1">Pulsera Dafne - 9840</h3>
+                                    <p class="bohoo-product-price text-dark mb-0">S/59.90 PEN</p>
+                                </a>
+                            </div>
+                            <!-- PRODUCT 7 -->
+                            <div class="col">
+                                <a href="detalle-tienda.html" class="text-decoration-none bohoo-product-card">
+                                    <div class="bohoo-product-image-container position-relative mb-3 overflow-hidden">
+                                        <img src="img/productos/producto1.webp" class="img-fluid w-100 product-img-main" alt="Pulsera Dafne">
+                                        <img src="img/productos/producto2.webp" class="img-fluid w-100 product-img-hover position-absolute top-0 start-0 h-100 object-fit-cover" alt="Pulsera Dafne Uso">
+                                        <div class="bohoo-btn-ver position-absolute bottom-0 start-0 w-100 text-center py-3 text-uppercase fw-semibold">
+                                            Ver
+                                        </div>
+                                        <div class="bohoo-new-badge position-absolute top-0 end-0 text-uppercase fw-semibold">
+                                            New
+                                        </div>
+                                    </div>
+                                    <h3 class="bohoo-product-title text-uppercase text-muted mb-1">Pulsera Dafne - 9840</h3>
+                                    <p class="bohoo-product-price text-dark mb-0">S/59.90 PEN</p>
+                                </a>
+                            </div>
+                            <!-- PRODUCT 8 -->
+                            <div class="col">
+                                <a href="detalle-tienda.html" class="text-decoration-none bohoo-product-card">
+                                    <div class="bohoo-product-image-container position-relative mb-3 overflow-hidden">
+                                        <img src="img/productos/producto1.webp" class="img-fluid w-100 product-img-main" alt="Pulsera Dafne">
+                                        <img src="img/productos/producto2.webp" class="img-fluid w-100 product-img-hover position-absolute top-0 start-0 h-100 object-fit-cover" alt="Pulsera Dafne Uso">
+                                        <div class="bohoo-btn-ver position-absolute bottom-0 start-0 w-100 text-center py-3 text-uppercase fw-semibold">
+                                            Ver
+                                        </div>
+                                        <div class="bohoo-final-sale-badge position-absolute top-0 end-0 text-uppercase fw-semibold">
+                                            Final Sale
+                                        </div>
+                                    </div>                                    
+                                    <h3 class="bohoo-product-title text-uppercase text-muted mb-1">Pulsera Dafne - 9840</h3>                                   
+                                    <div class="d-flex align-items-center flex-wrap gap-2 bohoo-promo-prices">
+                                        <span class="bohoo-price-old text-decoration-line-through text-muted">S/149.00 PEN</span>
+                                        <span class="bohoo-price-new text-dark">S/59.90 PEN</span>
+                                        <span class="bohoo-price-savings">Ahorras 60%</span>
+                                    </div>
+                                </a>
+                            </div>
+                            <!-- PRODUCT 9 -->
+                            <div class="col">
+                                <a href="detalle-tienda.html" class="text-decoration-none bohoo-product-card">
+                                    <div class="bohoo-product-image-container position-relative mb-3 overflow-hidden">                                        
+                                        <img src="img/productos/producto1.webp" class="img-fluid w-100 product-img-main" alt="Pulsera Dafne">                     
+                                        <img src="img/productos/producto2.webp" class="img-fluid w-100 product-img-hover position-absolute top-0 start-0 h-100 object-fit-cover" alt="Pulsera Dafne Uso">                                      
+                                        <div class="bohoo-btn-ver position-absolute bottom-0 start-0 w-100 text-center py-3 text-uppercase fw-semibold">
+                                            Ver
+                                        </div>
+                                        <div class="bohoo-final-sale-badge position-absolute top-0 end-0 text-uppercase fw-semibold">
+                                            Final Sale
+                                        </div>
+                                    </div>                                 
+                                    <h3 class="bohoo-product-title text-uppercase text-muted mb-1">Pulsera Dafne - 9840</h3>                              
+                                    <div class="d-flex align-items-center flex-wrap gap-2 bohoo-promo-prices">
+                                        <span class="bohoo-price-old text-decoration-line-through text-muted">S/149.00 PEN</span>
+                                        <span class="bohoo-price-new text-dark">S/59.90 PEN</span>
+                                        <span class="bohoo-price-savings">Ahorras 60%</span>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- ==========================================
+                                      PAGINACIÓN
+                        =========================================== -->
+                        <div class="d-flex justify-content-center mt-5 mb-4">
+                            <nav aria-label="Navegación de productos">
+                                <ul class="pagination bohoo-pagination align-items-center gap-4 m-0" id="paginationContainer">
+                                    
+                                    <li class="page-item">
+                                        <a class="page-link prev-btn" href="#" aria-label="Anterior" id="prevPageBtn">
+                                            <i class="bi bi-chevron-left"></i>
+                                        </a>
+                                    </li>
+
+                                    <li class="page-item">
+                                        <a class="page-link next-btn" href="#" aria-label="Siguiente" id="nextPageBtn">
+                                            <i class="bi bi-chevron-right"></i>
+                                        </a>
+                                    </li>
+
+                                </ul>
+                            </nav>
+                        </div>
+                    </div> 
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================================================
+                                                FOOTER
+        =========================================================================================--> 
+        <footer class="bohoo-footer pt-5 pb-3">
+            <div class="container px-4 px-lg-5">
+                <div class="row g-4 mb-5">
+                    
+                    <div class="col-12 col-md-4 footer-accordion-item">
+                        <h6 class="footer-title text-uppercase mb-md-4 mb-0 d-flex justify-content-between align-items-center" 
+                            data-bs-toggle="collapse" 
+                            data-bs-target="#collapseServicio" 
+                            aria-expanded="false" 
+                            aria-controls="collapseServicio">
+                            Servicio al Cliente
+                            <i class="fa-solid fa-chevron-down d-md-none chevron-icon"></i>
+                        </h6>
+                        
+                        <div class="collapse d-md-block" id="collapseServicio">
+                            <ul class="list-unstyled footer-links mt-3 mt-md-0 mb-0">
+                                <li><a href="nosotros.html">Libro de Reclamaciones</a></li>
+                                <li><a href="nosotros.html">Seguimiento de tu orden</a></li>
+                                <li><a href="nosotros.html">Preguntas Frecuentes</a></li>
+                                <li><a href="nosotros.html">Términos y Condiciones de Garantía</a></li>
+                                <li><a href="nosotros.html">Cambios y Devoluciones</a></li>
+                                <li><a href="nosotros.html">Envíos y formas de Pago</a></li>
+                                <li><a href="nosotros.html">Guía de cuidado y Bohoo Care</a></li>
+                                <li><a href="nosotros.html">Guía de Tallas</a></li>
+                                <li><a href="nosotros.html">Aviso de privacidad</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-4 footer-accordion-item">
+                        <h6 class="footer-title text-uppercase mb-md-4 mb-0 d-flex justify-content-between align-items-center" 
+                            data-bs-toggle="collapse" 
+                            data-bs-target="#collapseContacto" 
+                            aria-expanded="false" 
+                            aria-controls="collapseContacto">
+                            Contacto
+                            <i class="fa-solid fa-chevron-down d-md-none chevron-icon"></i>
+                        </h6>
+                        
+                        <div class="collapse d-md-block" id="collapseContacto">
+                            <ul class="list-unstyled footer-links mt-3 mt-md-0 mb-0">
+                                <li><a href="nosotros.html">Sobre Nosotros</a></li>
+                                <li><a href="nosotros.html">Encuentra tu tienda</a></li>
+                                <li><a href="nosotros.html">Regalos Especiales y Corporativos</a></li>
+                                <li><a href="nosotros.html">Reserva una cita de piercing</a></li>
+                                <li><a href="nosotros.html">Responsabilidad Bohoo</a></li>
+                                <li><a href="nosotros.html">Prensa</a></li>
+                                <li><a href="nosotros.html">Trabaja con Nosotros</a></li>
+                                <li><a href="nosotros.html">Contactanos</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-4 footer-accordion-item newsletter-column">
+                        <h6 class="footer-title text-uppercase mb-md-4 mb-3 d-flex justify-content-between align-items-center">
+                            Únete a nuestra lista de correos
+                        </h6>
+                        <div class="d-block"> <p class="footer-text mb-4">Suscríbete para estar enterada de nuestras promociones y lanzamientos de productos.</p>
+                            
+                            <div class="newsletter-wrapper position-relative mb-4">
+                                <input type="email" class="footer-input w-100" placeholder="Suscríbete a nuestra lista de correos">
+                                <button type="submit" class="footer-submit-btn position-absolute top-50 end-0 translate-middle-y">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-envelope" viewBox="0 0 16 16">
+                                        <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2-2H2a2 2 0 0 1-2-2V4Zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1H2Zm13 2.383-4.708 2.825L15 11.105V5.383Zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741ZM1 11.105l4.708-2.897L1 5.383v5.722Z"/>
+                                    </svg>
+                                </button>
+                            </div>
+
+                            <div class="social-icons d-flex gap-3">
+                                <a href="https://www.facebook.com/jeanpaul.sinticala" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="https://www.facebook.com/jeanpaul.sinticala" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                                <a href="https://www.facebook.com/jeanpaul.sinticala" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                                <a href="https://www.facebook.com/jeanpaul.sinticala" target="_blank" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center pt-4 border-top border-light border-opacity-25">
+                    <p class="mb-2 mb-md-0 text-white" style="font-size: 0.8rem;">&copy; 2026 Bohoo jewelry</p>
+                    
+                    <p class="mb-0 text-white" style="font-size: 0.85rem; font-weight: 500;">
+                        Hecho con <span class="text-danger fs-6">&hearts;</span> por NavitoSC
+                    </p>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/preload.js"></script>
+    <script src="js/aos.js"></script>
+    <script src="js/filtro.js"></script>
+    <script src="js/paginacion.js"></script>
+</body>
+</html>
